@@ -1,13 +1,27 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <title>Книга контактов</title>
+    <link rel="stylesheet" href="./src/styles/main.scss" />
   </head>
   <body>
-    <div id="app"></div>
+    <div class="app">
+      <header class="app__header">
+        <div class="wrapper header">
+          <h1 class="app__title">
+            <img src="./src/assets/icon/book.svg" alt="book" />Книга контактов
+          </h1>
+          <button class="button button--add-contact">
+            Добавить контакт<img src="./src/assets/icon/plus.svg" alt="plus" />
+          </button>
+          <button class="button button--manage-groups">Группы</button>
+        </div>
+      </header>
+      <main class="contacts-list"></main>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

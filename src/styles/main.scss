@@ -1,0 +1,42 @@
+@use "_variables";
+@use "_base";
+
+@use "./components/header";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.app {
+  width: 100%;
+  margin: auto;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+
+  .wrapper {
+    width: 100%;
+    max-width: var(--mobile-width-content);
+
+    @media (min-width: 375px) {
+      max-width: var(--content-width);
+    }
+  }
+
+  &__title {
+    width: 167px;
+    margin: 0;
+    color: var(--color-primary);
+    font-size: 1.8rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+  }
+}
