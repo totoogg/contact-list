@@ -1,6 +1,11 @@
 .app__header {
   height: 70px;
   background-color: var(--color-bg-header);
+  margin-bottom: 90px;
+
+  @media (min-width: 375px) {
+    margin-bottom: 16px;
+  }
 
   .header {
     padding: 16px;

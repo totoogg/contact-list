@@ -1,0 +1,12 @@
+.contacts-list {
+  .empty {
+    font-size: 1.8rem;
+    position: absolute;
+    width: 100%;
+    max-width: 190px;
+    bottom: calc(50% - 70px);
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 30%;
+  }
+}

@@ -2,18 +2,8 @@
 @use "_base";
 
 @use "./components/header";
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  font-size: 10px;
-  scroll-behavior: smooth;
-  overflow-x: hidden;
-}
+@use "./components/contacts-list";
+@use "./components/modal";
 
 .app {
   width: 100%;
@@ -38,5 +28,7 @@ html {
     font-weight: bold;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
   }
 }
