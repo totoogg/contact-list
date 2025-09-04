@@ -1,5 +1,6 @@
 import { contactModal } from "./components/contactModal";
 import { groupModal } from "./components/groupModal";
+import { renderContacts } from "./components/renderContacts";
 
 function closeModal(modal: HTMLElement) {
   setTimeout(() => {
@@ -13,3 +14,5 @@ document
 document
   .querySelector(".button--manage-groups")
   ?.addEventListener("click", () => groupModal(closeModal)());
+
+renderContacts();

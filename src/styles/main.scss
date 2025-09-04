@@ -13,10 +13,13 @@
 
   .wrapper {
     width: 100%;
+
     max-width: var(--mobile-width-content);
 
     @media (min-width: 375px) {
       max-width: var(--content-width);
+      padding-left: 16px;
+      padding-right: 16px;
     }
   }
 

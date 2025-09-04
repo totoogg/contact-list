@@ -4,7 +4,3 @@ export interface Contact {
   phone: string;
   group: string;
 }
-
-export interface Group {
-  name: string;
-}

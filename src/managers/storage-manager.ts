@@ -1,4 +1,4 @@
-import type { Contact, Group } from "../types";
+import type { Contact } from "../types";
 
 export class StorageManager {
   private contactsKey = "contacts";
@@ -13,12 +13,12 @@ export class StorageManager {
     localStorage.setItem(this.contactsKey, JSON.stringify(contacts));
   }
 
-  loadGroups(): Group[] {
+  loadGroups(): string[] {
     const data = localStorage.getItem(this.groupsKey);
     return data ? JSON.parse(data) : [];
   }
 
-  saveGroups(groups: Group[]): void {
+  saveGroups(groups: string[]): void {
     localStorage.setItem(this.groupsKey, JSON.stringify(groups));
   }
 }
