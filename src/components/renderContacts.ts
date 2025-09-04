@@ -36,12 +36,15 @@ export function renderContacts() {
     item.classList.add("contacts-list__item");
     item.innerHTML = `
       <span class="name">${contact.name}</span>
-      <span class="phone">${contact.phone}</span>
-
-      <div class="button__block">
+      <div class="content">
       
-        <button class="button button--edit" data-id="${contact.id}"></button>
-        <button class="button button--delete" data-id="${contact.id}"></button>
+        <span class="phone">${contact.phone}</span>
+
+        <div class="button__block">
+        
+          <button class="button button--edit" data-id="${contact.id}"></button>
+          <button class="button button--delete" data-id="${contact.id}"></button>
+        </div>
       </div>
     `;
     list.appendChild(item);
