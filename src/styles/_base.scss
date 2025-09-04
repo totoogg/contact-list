@@ -34,6 +34,7 @@ body {
   border: none;
   cursor: pointer;
   border-radius: 6px;
+  font-weight: bold;
   transition: background-color 0.3s ease;
 }
 
@@ -47,6 +48,7 @@ input {
   transition: all 0.3s ease-out;
   margin-bottom: 16px;
   height: 38px;
+  width: 100%;
 
   &.error {
     outline: 1px solid #ea3d2f;

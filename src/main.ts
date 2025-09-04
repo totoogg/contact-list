@@ -1,4 +1,5 @@
 import { contactModal } from "./components/contactModal";
+import { groupModal } from "./components/groupModal";
 
 function closeModal(modal: HTMLElement) {
   setTimeout(() => {
@@ -9,3 +10,6 @@ function closeModal(modal: HTMLElement) {
 document
   .querySelector(".button--add-contact")
   ?.addEventListener("click", () => contactModal(closeModal)("add"));
+document
+  .querySelector(".button--manage-groups")
+  ?.addEventListener("click", () => groupModal(closeModal)());

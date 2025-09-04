@@ -51,7 +51,7 @@ export function contactModal(closeModal: (modal: HTMLElement) => void) {
     );
 
     selectSingle_title.addEventListener("click", () => {
-      if ("active" === selectSingle.getAttribute("data-state")) {
+      if (selectSingle.getAttribute("data-state") === "active") {
         selectSingle.setAttribute("data-state", "");
       } else {
         selectSingle.setAttribute("data-state", "active");
@@ -59,10 +59,12 @@ export function contactModal(closeModal: (modal: HTMLElement) => void) {
     });
 
     for (let i = 0; i < selectSingle_labels.length; i++) {
-      selectSingle_labels[i].addEventListener("click", (evt) => {
-        selectSingle_title.textContent = (
-          evt.target as HTMLElement
-        ).textContent;
+      selectSingle_labels[i].addEventListener("click", (e) => {
+        const text = (e.target as HTMLElement).textContent;
+        selectSingle_title.textContent = text;
+        if (text !== "Выберите группу") {
+          selectSingle_title.classList.add("active");
+        }
         selectSingle.setAttribute("data-state", "");
       });
     }
