@@ -4,6 +4,7 @@
 @use "./components/header";
 @use "./components/contacts-list";
 @use "./components/modal";
+@use "./components/toast";
 
 .app {
   width: 100%;

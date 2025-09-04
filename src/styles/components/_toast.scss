@@ -1,0 +1,27 @@
+.toast-container {
+  position: fixed;
+  bottom: 60px;
+  right: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toast {
+  background-color: #ffffff;
+  padding: 17px;
+  border-radius: 6px;
+  opacity: 0;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: opacity 0.3s, transform 0.3s;
+  transform: translateY(20px);
+
+  &--visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
